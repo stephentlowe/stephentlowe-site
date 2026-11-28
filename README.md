@@ -27,9 +27,10 @@ Website address: https://stephentlowe.com
 | `index.html` | The **Home** page: photo, bio, experience, education, research interests. |
 | `awards.html` | The **Awards** page. |
 | `publications.html` | The **Publications** page. |
-| `style.css` | The look of the site: colours, fonts, spacing. |
+| `style.css` | The look of the site: colours, fonts, spacing. White background, Inter font. |
 | `favicon.svg` | The little "S" icon shown in the browser tab. |
 | `assets` | Pictures used on the site (`stephen-lowe.jpg` is my photo). |
+| `assets/fonts` | The Inter font (free, open licence). Similar to Cargo's Diatype font, which can only be used on Cargo sites. |
 | `robots.txt`, `sitemap.xml` | Help Google find my pages. Rarely need changing. |
 | `tools/deploy.sh` | The publish command (section 4). |
 | `.deploy` (hidden) | A temporary copy made while publishing. Safe to ignore. |
@@ -137,6 +138,12 @@ Wrote this guide.
 Copied my photo, bio, experience, education, research interests, awards and
 publications from my old JPL researcher page. Left out the NASA and JPL logos and
 JPL's website menus. Pages are now Home, Awards and Publications.
+
+**Step 11: Simpler design (28 Nov 2026).**
+White background, Inter font throughout, no lines or boxes. Removed dates from
+Experience and Education. Added "Muon Space, Distinguished Scientist" at the top of
+Experience. The bio now starts with a placeholder sentence (in grey italics, in
+`index.html`) for me to replace.
 
 ---
 
