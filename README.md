@@ -71,7 +71,7 @@ Easiest option: open Claude Code and ask, for example,
 2. Type this and press Return (change the words in quotes to describe your change):
 
    ```
-   cd ~/Sites/stephentlowe && tools/deploy.sh "updated about page"
+   cd ~/Sites/stephentlowe && tools/deploy.sh "updated publications"
    ```
 
 3. Wait. It takes about 30 seconds to a few minutes.
@@ -103,7 +103,7 @@ It has to be public for free hosting. It contains only the website files, nothin
 Wrote `tools/deploy.sh`. When run, it:
 - saves my changes and uploads them to GitHub
 - copies only the public website files (never notes, drafts or tools)
-- makes addresses clean (`stephentlowe.com/about` instead of `about.html`)
+- makes addresses clean (`stephentlowe.com/awards` instead of `awards.html`)
 - adds a version number so visitors always get the newest version
 - uploads the website and waits until it is live, then prints LIVE
 
