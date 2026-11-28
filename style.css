@@ -78,29 +78,38 @@ p { margin: 0 0 1rem; }
 a { color: var(--text); text-underline-offset: 2px; }
 .muted { color: var(--muted); }
 
-/* Profile: photo beside name, stacks on phones */
+/* Profile: photo with email underneath, name beside the photo's bottom edge; stacks on phones */
 .profile {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 1rem 1.5rem;
-  margin-bottom: 3.8rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "photo title"
+    "email .";
+  column-gap: 1.5rem;
+  margin-bottom: 2rem;
 }
 .profile img {
+  grid-area: photo;
   width: 164px;
   height: auto;
   display: block;
 }
+.profile .title { grid-area: title; align-self: end; }
 .profile h1 { margin: 0; }
 .profile .role { margin: 0; color: var(--text); }
-/* Email hangs below the photo so the name lines up with the photo's bottom edge */
-.profile .email { margin: 0.4rem 0 -1.8rem; font-size: 0.875rem; line-height: 1.4rem; white-space: nowrap; }
-.profile .email a { color: var(--muted); text-decoration: none; }
+.profile .email { grid-area: email; margin: 0.4rem 0 0; font-size: 0.875rem; white-space: nowrap; }
+.profile .email a {
+  color: var(--muted);
+  text-decoration: none;
+  -webkit-user-drag: none; /* drag selects the text instead of dragging the link */
+}
 .profile .email a:hover { color: #0b62d6; }
 @media (max-width: 490px) {
-  /* Name stacks under the photo on phones: keep the email in normal flow */
-  .profile { margin-bottom: 2rem; }
-  .profile .email { margin-bottom: 0; }
+  .profile {
+    grid-template-columns: auto;
+    grid-template-areas: "photo" "email" "title";
+  }
+  .profile .title { margin-top: 1rem; }
 }
 
 /* Plain lists */
