@@ -87,12 +87,12 @@ a { color: var(--text); text-underline-offset: 2px; }
   margin-bottom: 2rem;
 }
 .profile img {
-  width: 130px;
+  width: 164px;
   height: auto;
   display: block;
 }
 .profile h1 { margin: 0; }
-.profile .role { margin: 0; color: var(--muted); }
+.profile .role { margin: 0; color: var(--text); }
 .profile .email { margin: 0.4rem 0 0; font-size: 0.875rem; white-space: nowrap; }
 .profile .email a { color: var(--muted); text-decoration: none; }
 .profile .email a:hover { color: var(--text); }
