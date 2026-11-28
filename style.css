@@ -84,7 +84,7 @@ a { color: var(--text); text-underline-offset: 2px; }
   flex-wrap: wrap;
   align-items: flex-end;
   gap: 1rem 1.5rem;
-  margin-bottom: 2rem;
+  margin-bottom: 3.8rem;
 }
 .profile img {
   width: 164px;
@@ -93,9 +93,15 @@ a { color: var(--text); text-underline-offset: 2px; }
 }
 .profile h1 { margin: 0; }
 .profile .role { margin: 0; color: var(--text); }
-.profile .email { margin: 0.4rem 0 0; font-size: 0.875rem; white-space: nowrap; }
+/* Email hangs below the photo so the name lines up with the photo's bottom edge */
+.profile .email { margin: 0.4rem 0 -1.8rem; font-size: 0.875rem; line-height: 1.4rem; white-space: nowrap; }
 .profile .email a { color: var(--muted); text-decoration: none; }
-.profile .email a:hover { color: var(--text); }
+.profile .email a:hover { color: #0b62d6; }
+@media (max-width: 490px) {
+  /* Name stacks under the photo on phones: keep the email in normal flow */
+  .profile { margin-bottom: 2rem; }
+  .profile .email { margin-bottom: 0; }
+}
 
 /* Plain lists */
 ul.plain {
