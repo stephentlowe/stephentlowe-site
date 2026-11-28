@@ -142,8 +142,7 @@ JPL's website menus. Pages are now Home, Awards and Publications.
 **Step 11: Simpler design (28 Nov 2026).**
 White background, Inter font throughout, no lines or boxes. Removed dates from
 Experience, Education and Research Interests. Added "Muon Space, Distinguished Scientist" at the top of
-Experience. The bio now starts with a placeholder sentence (in grey italics, in
-`index.html`) for me to replace.
+Experience. The bio now starts with my work at Muon Space.
 
 ---
 
