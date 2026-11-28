@@ -34,7 +34,7 @@ body {
 }
 
 .wrap {
-  max-width: 40rem;
+  max-width: 46rem;
   margin: 0 auto;
   padding-inline: 1.25rem;
 }
@@ -86,6 +86,54 @@ h2 { font-size: 1.35rem; margin: 2.5rem 0 0.5rem; }
 }
 
 a { color: var(--accent); }
+
+/* Profile header: photo beside name, stacks on phones */
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin-bottom: 2rem;
+}
+.profile img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--rule);
+}
+.profile h1 { margin-bottom: 0.25rem; }
+.profile .role { margin: 0; color: var(--muted); font-size: 1.15rem; }
+
+/* Lists with a year or date range beside each item */
+ul.dated {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ul.dated li {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 0 1rem;
+  padding-block: 0.45rem;
+  border-bottom: 1px solid var(--rule);
+}
+ul.dated li:last-child { border-bottom: 0; }
+ul.dated .when {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+ul.dated.years li { grid-template-columns: 3.5rem 1fr; }
+ul.dated .detail { display: block; color: var(--muted); font-size: 0.95rem; }
+
+@media (max-width: 30rem) {
+  ul.dated li,
+  ul.dated.years li { grid-template-columns: 1fr; }
+}
+
+/* Numbered publication list */
+ol.pubs { padding-left: 1.75rem; }
+ol.pubs li { margin-bottom: 0.9rem; padding-left: 0.25rem; }
+ol.pubs li::marker { color: var(--muted); }
 
 footer.site {
   border-top: 1px solid var(--rule);

@@ -24,11 +24,12 @@ Website address: https://stephentlowe.com
 | File or folder | What it is |
 |---|---|
 | `README.md` | This guide. |
-| `index.html` | The **Home** page. |
-| `about.html` | The **About** page. |
+| `index.html` | The **Home** page: photo, bio, experience, education, research interests. |
+| `awards.html` | The **Awards** page. |
+| `publications.html` | The **Publications** page. |
 | `style.css` | The look of the site: colours, fonts, spacing. |
 | `favicon.svg` | The little "S" icon shown in the browser tab. |
-| `assets` | A folder for pictures and other files used on the site. |
+| `assets` | Pictures used on the site (`stephen-lowe.jpg` is my photo). |
 | `robots.txt`, `sitemap.xml` | Help Google find my pages. Rarely need changing. |
 | `tools/deploy.sh` | The publish command (section 4). |
 | `.deploy` (hidden) | A temporary copy made while publishing. Safe to ignore. |
@@ -50,7 +51,7 @@ To open this folder: in **Finder**, click **Go** in the menu bar, then **Home**,
 ## 3. How to change my website
 
 1. Open this folder in Finder (see above).
-2. Right-click `index.html` (Home) or `about.html` (About), choose **Open With**, then **TextEdit**.
+2. Right-click `index.html` (Home), `awards.html` or `publications.html`, choose **Open With**, then **TextEdit**.
    Tip: in TextEdit, go to **Settings > Open and Save** and tick
    **"Display HTML files as HTML code instead of formatted text"**, or the file will look strange.
 3. Change the words between the tags. For example, in
@@ -60,7 +61,7 @@ To open this folder: in **Finder**, click **Go** in the menu bar, then **Home**,
 5. To preview before publishing, double-click the file. It opens in your web browser.
 
 Easiest option: open Claude Code and ask, for example,
-"Change the text on my About page to say ..." and then "Publish it."
+"Add a new publication to my Publications page: ..." and then "Publish it."
 
 ---
 
@@ -126,11 +127,16 @@ automatically. Turned on "Enforce HTTPS" so every visitor gets the secure versio
 **Step 8: Tested.**
 All of these end up at https://stephentlowe.com with a valid certificate:
 http://stephentlowe.com, https://www.stephentlowe.com and http://www.stephentlowe.com.
-The About page works at https://stephentlowe.com/about.
+Each page works at a clean address, for example https://stephentlowe.com/awards.
 Checked on a phone-sized screen and a laptop-sized screen.
 
 **Step 9: Notes.**
 Wrote this guide.
+
+**Step 10: Moved my old JPL profile onto the site (28 Nov 2026).**
+Copied my photo, bio, experience, education, research interests, awards and
+publications from my old JPL researcher page. Left out the NASA and JPL logos and
+JPL's website menus. Pages are now Home, Awards and Publications.
 
 ---
 
