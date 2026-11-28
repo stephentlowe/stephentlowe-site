@@ -67,6 +67,10 @@ main { padding-block: 2rem 4rem; }
   height: auto;
   margin: 0 0 2rem;
 }
+.banner-sm { max-width: 42rem; }
+.contact { margin: -1.25rem 0 2rem; color: var(--muted); }
+.contact a { color: var(--muted); text-decoration: none; }
+.contact a:hover { color: var(--text); }
 
 /* Headings */
 h1, h2 { font-weight: 500; line-height: 1.25; }
