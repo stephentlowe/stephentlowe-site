@@ -109,5 +109,3 @@ ol.pubs { padding-left: 1.5rem; margin: 0; }
 ol.pubs li { margin-bottom: 0.85rem; padding-left: 0.25rem; }
 ol.pubs li::marker { color: var(--muted); }
 
-footer.site { color: var(--muted); font-size: 0.875rem; }
-footer.site .wrap { padding-block: 2rem; }
