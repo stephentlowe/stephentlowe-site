@@ -51,7 +51,10 @@ done
 [ -d assets ] && rsync -a --exclude '.gitkeep' --exclude '.DS_Store' assets/ "$OUT/assets/"
 shopt -u nullglob
 
-VERSION_CHECK='<script>(function(){var v="'"$STAMP"'";fetch("/version.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=t.trim();if(!t||t===v)return;var k="reloaded-"+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){return}location.reload()}).catch(function(){})})();</script>'
+# Visitors' browsers keep saved copies of pages. This small script checks version.txt
+# when a page opens (and when a tab is switched back to). If a newer version is live,
+# it loads that page fresh, once per page, then tidies the address bar.
+VERSION_CHECK='<script>(function(){var v="'"$STAMP"'";if(/[?&]v=/.test(location.search)&&history.replaceState){history.replaceState(null,"",location.pathname+location.hash)}function check(){fetch("/version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=t.trim();if(!t||t===v)return;var k="reloaded-"+t+location.pathname;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){return}location.replace(location.pathname+"?v="+t+location.hash)}).catch(function(){})}check();document.addEventListener("visibilitychange",function(){if(!document.hidden)check()})})();</script>'
 
 for page in "$OUT"/*.html; do
   STAMP="$STAMP" VERSION_CHECK="$VERSION_CHECK" perl -0pi -e '
