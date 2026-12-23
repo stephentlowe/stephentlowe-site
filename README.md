@@ -27,6 +27,7 @@ Website address: https://stephentlowe.com
 | `index.html` | The **Home** page: photo, bio, experience, education, research interests. |
 | `awards.html` | The **Awards** page. |
 | `publications.html` | The **Publications** page. |
+| `books.html` | The **Books** page, with links to Amazon. |
 | `style.css` | The look of the site: colours, fonts, spacing. White background, Inter font. |
 | `favicon.svg` | The little "S" icon shown in the browser tab. |
 | `assets` | Pictures used on the site (`stephen-lowe.jpg` is my photo). |
