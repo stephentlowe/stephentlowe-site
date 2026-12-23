@@ -84,7 +84,8 @@ fi
   git init -q -b gh-pages
   git add -A
   git commit -q -m "Publish $STAMP: $MSG"
-  git push -q -f "$REMOTE" gh-pages
+  # Larger buffer: pushes over 1 MB otherwise fail with "RPC failed; HTTP 400"
+  git -c http.postBuffer=157286400 push -q -f "$REMOTE" gh-pages
 )
 echo "Pushed version $STAMP to gh-pages."
 
